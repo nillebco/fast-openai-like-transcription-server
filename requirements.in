@@ -1,7 +1,7 @@
 ane_transformers
 openai-whisper
 coremltools
-torch
+torch>=2.10,<2.11
 fastapi
 python-multipart
 uvicorn
